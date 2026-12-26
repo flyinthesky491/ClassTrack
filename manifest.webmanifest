@@ -1,0 +1,11 @@
+{
+  "name": "ClassTrack – Attendance & Fees",
+  "short_name": "ClassTrack",
+  "description": "Free attendance and fee tracker for teachers.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#1f5f4a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

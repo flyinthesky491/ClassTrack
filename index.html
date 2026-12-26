@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClassTrack – Attendance &amp; Fees</title>
+<meta name="description" content="Free attendance and fee tracker for teachers. Works in your browser, no sign-up.">
+<meta name="theme-color" content="#1f5f4a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Setup / unlock -->
+<section id="auth" class="auth hidden">
+  <div class="auth-card">
+    <div class="logo"><span class="logo-mark">✓</span></div>
+    <h1 id="auth-title">Welcome</h1>
+    <p id="auth-sub" class="muted"></p>
+    <form id="auth-form" autocomplete="off"></form>
+    <p id="auth-error" class="error" role="alert"></p>
+  </div>
+</section>
+
+<!-- Main app -->
+<div id="app" class="app hidden">
+  <aside class="side" id="side">
+    <div class="brand"><span class="logo-mark sm">✓</span><span id="brand-name">ClassTrack</span></div>
+    <nav id="nav">
+      <a href="#/dashboard" data-r="dashboard">Dashboard</a>
+      <a href="#/attendance" data-r="attendance">Attendance</a>
+      <a href="#/students" data-r="students">Students</a>
+      <a href="#/fees" data-r="fees">Fees</a>
+      <a href="#/classes" data-r="classes">Classes</a>
+      <a href="#/reports" data-r="reports">Reports</a>
+      <a href="#/settings" data-r="settings">Backup &amp; Settings</a>
+    </nav>
+    <button class="btn ghost side-out" id="logout">Lock</button>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main">
+    <header class="top">
+      <button class="icon-btn menu" id="menu" aria-label="Open menu">☰</button>
+      <h1 id="page-title"></h1>
+      <span class="top-user muted" id="top-user"></span>
+    </header>
+    <div id="view" class="view"></div>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-box" id="modal-box"></div>
+</div>
+<div id="toast" class="toast"></div>
+
+<noscript><p style="padding:2rem">ClassTrack needs JavaScript. Please turn it on in your browser.</p></noscript>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
